@@ -1,0 +1,8 @@
+{
+  "name": "AI Room Declutterer & Organizer",
+  "description": "Upload photos of your rooms to get custom AI-powered decluttering checklists, organization storage ideas, and chat with a Zen space coach.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
